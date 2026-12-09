@@ -1,0 +1,27 @@
+[
+  {
+    "request_id": "req_lunch_101",
+    "store_id": "store_bj_cbd_08",
+    "order_cutoff_ts": 1733371200000,
+    "elapsed_ms": 11.4,
+    "deadline_ms": 25.0,
+    "target_edition": "menu_v2",
+    "clicks": [
+      {"dish_id": "d_01", "event_ts": 1733371140000, "combo_price_cents": 2800, "combo_energy_kcal": 620, "primary_taste": "spicy", "is_drink": false},
+      {"dish_id": "d_02", "event_ts": 1733371165000, "combo_price_cents": 1200, "combo_energy_kcal": 180, "primary_taste": "light", "is_drink": true},
+      {"dish_id": "d_03", "event_ts": 1733371188000, "combo_price_cents": 3200, "combo_energy_kcal": 740, "primary_taste": "savory", "is_drink": false}
+    ]
+  },
+  {
+    "request_id": "req_lunch_102",
+    "store_id": "store_sh_lujiazui_12",
+    "order_cutoff_ts": 1733371500000,
+    "elapsed_ms": 14.8,
+    "deadline_ms": 25.0,
+    "target_edition": "menu_v1",
+    "clicks": [
+      {"dish_id": "d_11", "event_ts": 1733371410000, "dish_price_fen": 3600, "kcal": 780, "flavor": "savory", "is_drink": false},
+      {"dish_id": "d_12", "event_ts": 1733371460000, "dish_price_fen": 900, "kcal": 140, "flavor": "sweet", "is_drink": true}
+    ]
+  }
+]

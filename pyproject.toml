@@ -1,0 +1,13 @@
+[build-system]
+requires = []
+build-backend = ""
+
+[project]
+name = "meal-combo-feats"
+version = "0.1.0"
+description = "Lunch-rush meal combo feature schema evolution, anti-leakage watermark guard, and timeout fallback service"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+meal-combo-feats = "meal_combo_feats.cli:main"

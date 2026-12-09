@@ -1,0 +1,32 @@
+{
+  "leaky_post_order_request": {
+    "request_id": "req_dirty_leak_901",
+    "store_id": "store_hz_xihu_03",
+    "order_cutoff_ts": 1733371200000,
+    "elapsed_ms": 9.2,
+    "deadline_ms": 25.0,
+    "clicks": [
+      {"dish_id": "d_ok", "event_ts": 1733371100000, "combo_price_cents": 2600, "combo_energy_kcal": 580, "primary_taste": "savory", "is_drink": false},
+      {"dish_id": "d_future_leak", "event_ts": 1733371208500, "combo_price_cents": 5900, "combo_energy_kcal": 1100, "primary_taste": "spicy", "is_drink": false}
+    ]
+  },
+  "offset_constant_sequence": {
+    "request_id": "req_dirty_offset_902",
+    "store_id": "store_gz_tianhe_05",
+    "order_cutoff_ts": 1733371200000,
+    "elapsed_ms": 8.0,
+    "deadline_ms": 25.0,
+    "clicks": [
+      {"dish_id": "d_c1", "event_ts": 1733371110000, "combo_price_cents": 100000.0, "combo_energy_kcal": 100500.0, "primary_taste": "light", "is_drink": false},
+      {"dish_id": "d_c2", "event_ts": 1733371120000, "combo_price_cents": 100000.0, "combo_energy_kcal": 100500.0, "primary_taste": "light", "is_drink": false}
+    ]
+  },
+  "rush_timeout_empty_menu": {
+    "request_id": "req_dirty_timeout_903",
+    "store_id": "store_sz_nanshan_19",
+    "order_cutoff_ts": 1733371200000,
+    "elapsed_ms": 42.5,
+    "deadline_ms": 25.0,
+    "clicks": []
+  }
+}

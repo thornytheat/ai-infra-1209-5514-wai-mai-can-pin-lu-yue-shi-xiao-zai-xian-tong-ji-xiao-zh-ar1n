@@ -1,0 +1,45 @@
+[
+  {
+    "edition_id": "menu_v1",
+    "revision": 1,
+    "effective_start_ts": 1700000000000,
+    "effective_end_ts": 1730000000000,
+    "slot_aliases": {
+      "dish_price_fen": "unit_price_cents",
+      "kcal": "energy_kcal",
+      "flavor": "taste_code"
+    },
+    "taste_histogram": {
+      "spicy": 0.30,
+      "savory": 0.35,
+      "light": 0.20,
+      "sweet": 0.10,
+      "sour": 0.05
+    },
+    "price_scale": {"mean": 3150.0, "std": 950.0},
+    "calorie_scale": {"mean": 680.0, "std": 180.0}
+  },
+  {
+    "edition_id": "menu_v2",
+    "revision": 2,
+    "effective_start_ts": 1730000000000,
+    "effective_end_ts": 1890000000000,
+    "slot_aliases": {
+      "dish_price_fen": "combo_price_cents",
+      "unit_price_cents": "combo_price_cents",
+      "kcal": "combo_energy_kcal",
+      "energy_kcal": "combo_energy_kcal",
+      "flavor": "primary_taste",
+      "taste_code": "primary_taste"
+    },
+    "taste_histogram": {
+      "spicy": 0.28,
+      "savory": 0.34,
+      "light": 0.22,
+      "sweet": 0.09,
+      "sour": 0.07
+    },
+    "price_scale": {"mean": 3420.0, "std": 1080.0},
+    "calorie_scale": {"mean": 710.0, "std": 195.0}
+  }
+]

@@ -1,0 +1,14 @@
+services:
+  meal-combo-feats:
+    build: .
+    ports:
+      - "${PORT:-18514}:8000"
+    environment:
+      - PYTHONPATH=/app/src
+      - MEAL_DB_PATH=/app/data/meal_combo.db
+      - MEAL_PORT=8000
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3

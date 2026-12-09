@@ -1,0 +1,19 @@
+{
+  "service": "meal_combo_feats",
+  "default_schema_edition": "menu_v2",
+  "psi_alert_threshold": 0.25,
+  "psi_epsilon": 1e-6,
+  "rush_deadline_ms": 25.0,
+  "skew_guard_ms": 500,
+  "welford_eps": 1e-8,
+  "max_seq_len": 16,
+  "price_buckets": [0, 1800, 2800, 4200, 6800],
+  "taste_tags": ["spicy", "savory", "light", "sweet", "sour"],
+  "fallback_prior": {
+    "norm_price_z": 0.0,
+    "norm_calorie_z": 0.0,
+    "spicy_ratio": 0.25,
+    "combo_affinity": 0.55,
+    "drink_pair_rate": 0.42
+  }
+}
